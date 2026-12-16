@@ -33,7 +33,7 @@ My research interests are the **reliability and efficiency of multimodal generat
     <ul class="styled-list">
       <li><strong>PhD in Computer Science</strong> - University at Buffalo, The State University of New York (2023 - Expected 2027)</li>
       <li><strong>MS by Research in Computer Science</strong> - University at Buffalo, The State University of New York (2021 - 2023)</li>
-      <li><strong>B.Tech in Information Technology</strong> - Walchand College of Engineering, Shivaji University, India (2013 - 2017)</li>
+      <li><strong>B.Tech in Information Technology</strong> - Walchand College of Engineering, Sangli, India (2013 - 2017)</li>
     </ul>
 
     <h3>Professional Experience</h3>
