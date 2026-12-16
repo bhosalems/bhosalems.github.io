@@ -25,17 +25,25 @@
 - title: Experience
   type: time_table
   contents:
+    - title: Applied Scientist Intern
+      institution: Amazon, Seattle, WA, USA
+      logo: assets/img/logos/amazon.svg
+      year: Aug – Nov 2026
+      description:
+        - "Research Topics: Efficient diffusion model sampling."
+        - "Advisor: Osama Makansi."
+
     - title: Visiting Research Scholar
       institution: Johns Hopkins University, Baltimore, MD, USA
       logo: assets/img/logos/jhu.png
-      year: 2026
+      year: Jun – Aug 2026
       description:
         - "Research Topics: Multi-video understanding."
 
     - title: Research Assistant and Lab Manager
       institution: Institute of Artificial Intelligence and Data Science, University at Buffalo, Buffalo, NY, USA
       logo: assets/img/logos/ub.png
-      year: 2022 – Present
+      year: May 2022 – Present
       description:
         - "Research Topics: Multi-modal generative AI."
 
@@ -56,25 +64,32 @@
       description:
         - Reduced execution time of variants of the 'ls' command by 20% using directory inode read-ahead algorithm.
 
-- title: On-going Research Projects
+- title: Current Research Projects
   type: nested_list
   contents:
-    - title: Id-Diff
+    - title: Accelerated Diffusion Sampling
       items:
-        - Exploring relationships between intrinsic dimension of data and generative performance of latent diffusion models.
-        - In collaboration with Carez AI and University of Montreal.
-    - title: AI Agents for Pathology
-      items:
-        - Exploring agentic AI for computational pathology that predicts patient survival while remaining clinically interpretable.
-        - In collaboration with NYU Langone Health.
-    - title: Few Step Distillation of Flow Models
-      items:
-        - Tackling the issues of training GAN in distillation.
-        - In collaboration with Meta.
-    - title: Multi-Video Understanding
+        - Making diffusion models generate in one or a few steps without losing quality, e.g., FisherDistill (closed-form Fisher critics for diffusion distillation).
+    - title: Multi-Video Understanding with Memory Models
       items:
         - Tackling efficiency and grounding of article generation from multiple videos given a query.
-        - In collaboration with Johns Hopkins University.
+        - In collaboration with Johns Hopkins University and Adobe.
+
+- title: Invited Talks
+  type: time_table
+  contents:
+    - title: Introduction to Image Generative Models
+      institution: University at Buffalo
+      year: Oct 2025
+    - title: Soccer Player Re-identification
+      institution: University at Buffalo
+      year: May 2022
+    - title: Automated Analysis of Sporting Event Videos (Talk 2)
+      institution: University at Buffalo
+      year: Apr 2022
+    - title: Automated Analysis of Sporting Event Videos (Talk 1)
+      institution: University at Buffalo
+      year: Mar 2022
 
 - title: Professional Services
   type: time_table
