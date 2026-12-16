@@ -34,6 +34,16 @@
   },
   "work": [
     {
+      "name": "Amazon",
+      "position": "Applied Scientist Intern",
+      "location": "Seattle, WA, USA",
+      "url": "https://www.amazon.science",
+      "startDate": "2026-08-01",
+      "endDate": "2026-11-30",
+      "summary": "Research topics: efficient diffusion model sampling.",
+      "highlights": []
+    },
+    {
       "name": "Johns Hopkins University",
       "position": "Visiting Research Scholar",
       "location": "Baltimore, MD, USA",
@@ -111,6 +121,34 @@
   ],
   "publications": [
     {
+      "name": "FisherDistill: Diffusion Distribution Distillation via Closed-Form Fisher Critics",
+      "publisher": "arXiv 2026",
+      "releaseDate": "2026-11-01",
+      "url": "https://arxiv.org/abs/2611.07604",
+      "summary": "Mahesh Bhosale, Yuanhao Zhai, Siwei Lyu, Junsong Yuan, David Doermann, Defang Chen"
+    },
+    {
+      "name": "RADI3N: Training-Free Geometric Image Editing via Parametric 3D Control",
+      "publisher": "IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) 2027",
+      "releaseDate": "2027-01-01",
+      "url": "",
+      "summary": "Abdul Wasi, Akhil V S S Gorugantu, Mahesh Bhosale, Sauradip Nag, Anjan Dutta, Junsong Yuan, David Doermann"
+    },
+    {
+      "name": "Volumetric Directional Diffusion: Anchoring Uncertainty Quantification in Anatomical Consensus for Ambiguous Medical Image",
+      "publisher": "IEEE International Conference on Bioinformatics and Biomedicine (BIBM) 2026",
+      "releaseDate": "2026-12-01",
+      "url": "",
+      "summary": "Chao Wu, Mahesh Bhosale, Kangxian Xie, Pouya Karimian, David Doermann, Mingchen Gao"
+    },
+    {
+      "name": "Score-Control for Hallucination Reduction in Diffusion Models",
+      "publisher": "arXiv 2026",
+      "releaseDate": "2026-11-01",
+      "url": "",
+      "summary": "Mahesh Bhosale*, Naresh Kumar Devulapalli*, Abdul Wasi, Chau Pham, Vishnu Lokhande, David Doermann"
+    },
+    {
       "name": "FairLLaVA: Fairness-Aware Parameter-Efficient Fine-Tuning for Large Vision-Language Assistants",
       "publisher": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2026",
       "releaseDate": "2026-06-01",
@@ -137,20 +175,6 @@
       "releaseDate": "2026-08-01",
       "url": "",
       "summary": "Pengyu Yan*, Akhil V S S Gorugantu*, Mahesh Bhosale, Abdul Wasi, Vishvesh Trivedi, David Doermann"
-    },
-    {
-      "name": "Variance-Guided Score Regularization for Hallucination Mitigation in Diffusion Models",
-      "publisher": "Under Review, 2026",
-      "releaseDate": "2026-01-01",
-      "url": "",
-      "summary": "Mahesh Bhosale*, Naresh Kumar Devulapalli*, Abdul Wasi, Chau Pham, Vishnu Lokhande, David Doermann"
-    },
-    {
-      "name": "RADI3N: Training-Free Geometric Image Editing via Parametric 3D Control",
-      "publisher": "Under Review, 2026",
-      "releaseDate": "2026-01-01",
-      "url": "",
-      "summary": "Abdul Wasi, Akhil V S S Gorugantu, Mahesh Bhosale, Sauradip Nag, Anjan Dutta, Junsong Yuan, David Doermann"
     },
     {
       "name": "PathDiff: Histopathology Image Synthesis with Unpaired Text and Mask Conditions",
@@ -190,32 +214,16 @@
   ],
   "projects": [
     {
-      "name": "Id-Diff",
-      "summary": "Exploring relationships between the intrinsic dimension of data and the generative performance of latent diffusion models. In collaboration with Carez AI and the University of Montreal.",
+      "name": "Accelerated Diffusion Sampling",
+      "summary": "Making diffusion models generate in one or a few steps without losing quality, e.g., FisherDistill (closed-form Fisher critics for diffusion distillation).",
       "highlights": [],
       "startDate": "2025-01-01",
       "endDate": "",
-      "url": ""
+      "url": "https://bhosalems.github.io/FisherDistill/"
     },
     {
-      "name": "AI Agents for Pathology",
-      "summary": "Exploring agentic AI for computational pathology that predicts patient survival while remaining clinically interpretable. In collaboration with NYU Langone Health.",
-      "highlights": [],
-      "startDate": "2025-01-01",
-      "endDate": "",
-      "url": ""
-    },
-    {
-      "name": "Few-Step Distillation of Flow Models",
-      "summary": "Tackling the instability of GAN training when distilling flow-based generative models into few-step samplers. In collaboration with Meta.",
-      "highlights": [],
-      "startDate": "2025-01-01",
-      "endDate": "",
-      "url": ""
-    },
-    {
-      "name": "Multi-Video Understanding",
-      "summary": "Improving the efficiency and grounding of article generation from multiple videos given a query. In collaboration with Johns Hopkins University.",
+      "name": "Multi-Video Understanding with Memory Models",
+      "summary": "Improving the efficiency and grounding of article generation from multiple videos given a query. In collaboration with Johns Hopkins University and Adobe.",
       "highlights": [],
       "startDate": "2025-01-01",
       "endDate": "",
