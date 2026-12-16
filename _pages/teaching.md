@@ -11,6 +11,14 @@ nav_order: 6
 
 #### Teaching Assistant
 
+**\_CSE 4/573 Computer Vision and Pattern Recognition, Fall 25**
+
+Assisting [Dr. Junsong Yuan](https://cse.buffalo.edu/~jsyuan/) in CSE 4/573 Computer Vision and Pattern Recognition.
+
+<hr>
+
+#### Teaching Assistant
+
 **\_CSE 4/574: Spring 24, Fall 24**
 
 Helping Dr. Kumari and Dr. Asif Imran in guiding students in projects and programming assignments in CSE 4/574 [Introduction to ML](https://cse.buffalo.edu/~poonamku/)
