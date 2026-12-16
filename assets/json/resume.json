@@ -6,7 +6,7 @@
     "email": "mbhosale@buffalo.edu",
     "phone": "",
     "url": "https://bhosalems.github.io",
-    "summary": "PhD candidate at the University at Buffalo advised by Dr. David Doermann. Research interests: image/video synthesis via diffusion models, and VQA and fairness issues of Multi-Modal Large Language Models (MLLMs).",
+    "summary": "PhD candidate at the University at Buffalo co-advised by Dr. David Doermann and Dr. Junsong Yuan. Research interests: reliability and efficiency of multimodal generative models: diffusion models and multimodal LLMs.",
     "location": {
       "address": "Buffalo, NY, USA",
       "postalCode": "14260",
@@ -50,7 +50,7 @@
       "url": "https://engineering.buffalo.edu/ai-data-science.html",
       "startDate": "2022-05-01",
       "endDate": "Present",
-      "summary": "Research topics: multi-modal generative AI. Advised by Dr. David Doermann (A2IL Lab).",
+      "summary": "Research topics: multi-modal generative AI. Advised by Dr. David Doermann and Dr. Junsong Yuan.",
       "highlights": []
     },
     {

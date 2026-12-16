@@ -12,10 +12,6 @@ nav_order: 2
 
 {% bibliography %}
 
-<h2 class="bibliography-heading mt-5">Under Review</h2>
-
-{% bibliography --file under_review %}
-
 </div>
 
 <style>

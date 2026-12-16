@@ -56,3 +56,15 @@
 "ACL 2026":
   url: https://2026.aclweb.org/
   color: "#B71C1C"
+
+"arXiv 2026":
+  url: https://arxiv.org/
+  color: "#B31B1B"
+
+"BIBM 2026":
+  url: https://ieeebibm.org/
+  color: "#00695C"
+
+"WACV 2027":
+  url: https://wacv.thecvf.com/
+  color: "#E65100"
